@@ -1,0 +1,14 @@
+# Runtime database & local server artifacts
+database/*.sqlite
+database/*.sqlite-journal
+
+# User-uploaded media (keep demo assets)
+uploads/properties/rm_*
+uploads/reviews/rm_*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

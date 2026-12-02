@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#262626"/>
+  <rect x="40" y="40" width="720" height="420" rx="20" fill="#171717" stroke="#FACC15" stroke-width="4"/>
+  <rect x="95" y="215" width="290" height="175" rx="14" fill="#FFFFFF"/>
+  <rect x="425" y="215" width="280" height="175" rx="14" fill="#FACC15"/>
+  <text x="95" y="102" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="26" font-weight="bold">COLLEGE ROAD BRIGHT PG</text>
+  <text x="95" y="134" fill="#FACC15" font-family="Arial, sans-serif" font-size="16">Nashik • Home-Style Meals • CCTV • Study Desks</text>
+</svg>

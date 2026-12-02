@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#171717"/>
+  <rect x="40" y="40" width="720" height="420" rx="20" fill="#FFFFFF" stroke="#171717" stroke-width="4"/>
+  <rect x="85" y="185" width="380" height="215" rx="14" fill="#FACC15"/>
+  <rect x="495" y="185" width="220" height="215" rx="14" fill="#171717"/>
+  <rect x="120" y="235" width="310" height="110" rx="10" fill="#FFFFFF"/>
+  <text x="85" y="100" fill="#171717" font-family="Arial, sans-serif" font-size="26" font-weight="bold">2BHK STUDENT APARTMENT</text>
+  <text x="85" y="132" fill="#737373" font-family="Arial, sans-serif" font-size="16">Vile Parle West • Modular Kitchen • Washing Machine • AC</text>
+</svg>
